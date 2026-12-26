@@ -1,0 +1,14 @@
+REM By GoofyKetchup - It look up for explorer in task manager and end task it
+REM This can causes unsaved work loose but a simple reboot should make the UI come back.
+DELAY 200
+CTRL SHIFT ESC
+DELAY 600
+TAB
+TAB
+TAB
+TAB
+TAB
+STRING EXPLORER
+DELAY 100
+DOWN
+DELETE

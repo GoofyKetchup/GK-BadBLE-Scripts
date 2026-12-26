@@ -1,0 +1,8 @@
+REM By GoofyKetchup - Open Notepad and type a scary message.
+REM This script is harmless. You can modify the message like you want.
+DELAY 400
+GUI R
+DELAY 400
+STRING notepad
+DELAY 400
+STRING Hahaha. You fool! You have been hacked by GoofyKetchup with an BadBLE/BadUSB DuckyScript!

